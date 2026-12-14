@@ -23,6 +23,7 @@ Possible results:
 The system should return the most relevant sentences.
 
 Requirements:
+
 Generate embeddings,
 Store embeddings,
 Generate query embedding,
