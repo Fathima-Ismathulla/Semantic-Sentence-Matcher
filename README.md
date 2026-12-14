@@ -4,7 +4,6 @@ finds the sentence most semantically related to a user's query.
 Dataset
 
 Create 30 sentences covering:
-
 Programming,
 AI,
 Education,
