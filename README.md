@@ -16,11 +16,8 @@ Query:
 "I want to learn artificial intelligence"
 
 Possible results:
-
 "Machine learning is a branch of AI."
-
 "Python is used for programming."
-
 "I want to travel to Japan."
 
 The system should return the most relevant sentences.
